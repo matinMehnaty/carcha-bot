@@ -21,7 +21,7 @@ import asyncio
 import threading
 
 from file_python_0_0.sms_bome_000 import *
-from file_python_0_0.passwored_of_google_010 import *
+from file_python_0_0.password_of_google_010 import *
 from file_python_0_0.lotary_033 import *
 from file_python_0_0.qrcode_031 import *
 from file_python_0_0.youtub_down_030 import *
